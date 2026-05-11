@@ -1,0 +1,29 @@
+{
+    "name": "callismart/http",
+    "description": "A lightweight, multi-adapter HTTP client for PHP 8.1+ with AWS SigV4 support and fallbacks for restricted environments.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Callistus Nwachukwu",
+            "email": "your-email@example.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.1"
+    },
+    "suggest": {
+        "ext-curl": "Allows the use of CurlAdapter for better performance and parallel requests.",
+        "ext-openssl": "Required for secure (HTTPS) connections when using SocketAdapter or FopenAdapter."
+    },
+    "autoload": {
+        "psr-4": {
+            "Callismart\\Http\\": "src/"
+        },
+        "files": [
+            "src/functions.php"
+        ]
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
