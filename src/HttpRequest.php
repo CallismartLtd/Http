@@ -6,7 +6,7 @@
  * Constructed once and passed to any HttpAdapterInterface implementation.
  *
  * @package Callismart\Http
- * @since 0.2.0
+ * @since 1.0.0
  */
 
 declare( strict_types = 1 );

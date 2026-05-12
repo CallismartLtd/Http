@@ -7,7 +7,7 @@
  * Requires allow_url_fopen = On in php.ini.
  *
  * @package Callismart\Http\Adapters
- * @since 0.2.0
+ * @since 1.0.0
  */
 
 declare( strict_types = 1 );

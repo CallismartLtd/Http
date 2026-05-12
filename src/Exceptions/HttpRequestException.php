@@ -6,7 +6,7 @@
  * such as a DNS resolution failure, refused connection, or socket error.
  *
  * @package Callismart\Http\Exceptions
- * @since 0.2.0
+ * @since 1.0.0
  */
 
 declare( strict_types = 1 );

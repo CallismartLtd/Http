@@ -6,7 +6,7 @@
  * Returned by all HttpAdapterInterface implementations.
  *
  * @package Callismart\Http
- * @since 0.2.0
+ * @since 1.0.0
  */
 
 declare( strict_types = 1 );

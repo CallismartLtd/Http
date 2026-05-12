@@ -7,7 +7,7 @@
  *
  * @see     https://docs.aws.amazon.com/general/latest/gr/sigv4-create-canonical-request.html
  * @package Callismart\Http
- * @since   0.2.0
+ * @since   1.0.0
  */
 
 declare( strict_types = 1 );
