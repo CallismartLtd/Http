@@ -1,6 +1,9 @@
 <?php
 
-namespace Callismart\Http;if ( ! function_exists( 'Callismart\Http\callismart_http_client' ) ) {
+namespace Callismart\Http;
+
+if ( ! function_exists( 'callismart_http_client' ) ) {
+
     /**
      * Helper to instantiate the client without 'new'.
      */

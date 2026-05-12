@@ -1,6 +1,6 @@
 <?php
 /**
- * HTTP Response Value Object.
+ * HTTP response class file.
  *
  * Immutable representation of a received HTTP response.
  * Returned by all HttpAdapterInterface implementations.
