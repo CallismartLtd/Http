@@ -3,6 +3,14 @@
     "description": "A lightweight, multi-adapter HTTP client for PHP 8.1+ with AWS SigV4 support and fallbacks for restricted environments.",
     "type": "library",
     "license": "MIT",
+    "keywords": [
+        "http",
+        "client",
+        "curl",
+        "socket",
+        "aws",
+        "sigv4"
+    ],
     "authors": [
         {
             "name": "Callistus Nwachukwu",
