@@ -46,9 +46,16 @@ class HttpClient {
     /**
      * Constructor.
      *
-     * @param HttpAdapterInterface $adapter Http Adpater adapter.
+     * @param HttpAdapterInterface|null $adapter Http Adpater adapter.
+     * @throws HttpRequestException If no adapter is available.
      */
-    public function __construct( protected HttpAdapterInterface $adapter ) {}
+    public function __construct(
+        protected ?HttpAdapterInterface $adapter = null
+    ) {
+        if ( ! isset( $this->adapter ) ) {
+            $this->adapter = static::auto_client();
+        }
+    }
 
     /*
     |---------------
