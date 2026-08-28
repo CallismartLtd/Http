@@ -37,13 +37,6 @@ use Callismart\Http\Exceptions\HttpRequestException;
 class HttpClient {
 
     /**
-     * The resolved adapter used for all requests.
-     *
-     * @var HttpAdapterInterface
-     */
-    protected HttpAdapterInterface $adapter;
-
-    /**
      * Default headers merged into every request.
      *
      * @var array<string,string>
@@ -53,15 +46,9 @@ class HttpClient {
     /**
      * Constructor.
      *
-     * If no adapter is provided, the best available adapter is
-     * auto-detected in priority order: cURL → fopen → socket.
-     *
-     * @param HttpAdapterInterface|null $adapter Optional explicit adapter.
-     * @throws HttpRequestException If no adapter is available.
+     * @param HttpAdapterInterface $adapter Http Adpater adapter.
      */
-    public function __construct( ?HttpAdapterInterface $adapter = null ) {
-        $this->adapter = $adapter ?? $this->resolve_adapter();
-    }
+    public function __construct( protected HttpAdapterInterface $adapter ) {}
 
     /*
     |---------------
@@ -251,7 +238,8 @@ class HttpClient {
      * @return HttpAdapterInterface
      * @throws HttpRequestException If no adapter is available.
      */
-    protected function resolve_adapter(): HttpAdapterInterface {
+    public static function auto_client(): HttpAdapterInterface {
+        /** @var HttpAdapterInterface[] */
         $candidates = [
             new CurlAdapter(),
             new FopenAdapter(),
